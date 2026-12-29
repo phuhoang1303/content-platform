@@ -120,6 +120,8 @@ npm run db:migrate
 
 Chất lượng bài phụ thuộc nhiều vào giọng văn và bài mẫu bạn nhập: bộ quy tắc khởi đầu chỉ là điểm xuất phát.
 
+Cách dùng từng màn hình và một tuần làm việc mẫu: xem [HUONG-DAN-SU-DUNG.md](HUONG-DAN-SU-DUNG.md).
+
 ### Thêm, lưu trữ, xóa workspace
 - **Thêm:** menu chọn workspace › **+ Tạo workspace mới** (hoặc Cài đặt › Workspace). Workspace mới dùng bộ mẫu trung tính và tách biệt hoàn toàn với các workspace khác.
 - **Lưu trữ** (Cài đặt › Workspace):

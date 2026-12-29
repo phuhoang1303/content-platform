@@ -4,6 +4,8 @@ Web app chạy trên máy (localhost): lên kế hoạch nội dung theo tuần,
 
 **Cài đặt trên máy mới, sao lưu và khôi phục: xem [docs/SETUP.md](docs/SETUP.md).**
 
+**Cách dùng hằng ngày (lập kế hoạch, duyệt bài, đăng, Trợ lý): xem [docs/HUONG-DAN-SU-DUNG.md](docs/HUONG-DAN-SU-DUNG.md).**
+
 Muốn nhờ Claude Code cài giúp: mở Claude Code trong thư mục này và nhắn "Cài app này theo docs/SETUP.md".
 
 ## Yêu cầu
