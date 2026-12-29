@@ -149,7 +149,8 @@ export function createClaudeCliProvider(options: ClaudeCliOptions = {}): AiProvi
     modelFor: (tier) => MODEL_ALIAS[tier],
 
     async generateText(input: GenerateTextInput, opts?: CallOptions): Promise<GenerateTextResult> {
-      const command = options.command ?? process.env.CLAUDE_CLI_PATH ?? "claude";
+      // a blank "CLAUDE_CLI_PATH=" line (as in .env.example) means "not set"
+      const command = options.command ?? (process.env.CLAUDE_CLI_PATH?.trim() || "claude");
       const workDir = options.workDir ?? path.join(os.tmpdir(), "content-platform-claude-cli");
       fs.mkdirSync(workDir, { recursive: true });
       const system = systemWithJson(input.system, input.json);
