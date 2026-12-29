@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.ico binary
+*.png binary
+# Windows batch files must keep CRLF line endings
+*.cmd text eol=crlf
+*.bat text eol=crlf

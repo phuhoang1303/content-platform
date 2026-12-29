@@ -1,0 +1,22 @@
+# dependencies & build
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# local data (SQLite, downloaded images, renders)
+.data/
+.data-trial/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
